@@ -22,3 +22,6 @@ Elina's StateTree does not move her directly or hardcode each obstacle. It decid
 
 ## Workflow Note
 Built in Unreal Engine 5 with Claude via MCP assisting on Blueprint and StateTree scaffolding. Level blockouts, collision/traversal tuning, and PIE verification were handled directly in engine.
+
+## LINKS
+https://www.artstation.com/kaixellx
